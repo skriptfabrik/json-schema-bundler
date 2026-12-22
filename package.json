@@ -29,5 +29,12 @@
   },
   "bin": {
     "json-schema-bundler": "./json-schema-bundler-cli.mjs"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.15.1",
+      "onFail": "download"
+    }
   }
 }
